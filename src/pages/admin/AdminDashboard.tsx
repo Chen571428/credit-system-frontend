@@ -27,7 +27,6 @@ import {
     batchAssignCredits,
     manualAssignCredit,
     getStudentRecords,
-    updateRecord,
     deleteRecord,
     exportCredits,
     type User as UserType,
